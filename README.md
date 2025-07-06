@@ -19,7 +19,6 @@
 - **HTML5**
 - **CSS3**
 - **JavaScript (Vanilla)**
-- [Optional] If used: Bootstrap / jQuery / any library
 
 ---
 
